@@ -1,0 +1,4 @@
+feat(cli): add JSON output for release plans
+fix(parser): support hash-prefixed git log lines
+docs: document maintainer release workflow
+chore(ci): run unit tests on pull requests

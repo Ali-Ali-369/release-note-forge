@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "release-note-forge"
+version = "0.1.0"
+description = "Local release-note drafts from conventional commits"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Open Source Maintainers" }]
+keywords = ["release-notes", "changelog", "conventional-commits", "maintainers"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Topic :: Software Development :: Version Control :: Git",
+]
+
+[project.scripts]
+release-note-forge = "release_note_forge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
